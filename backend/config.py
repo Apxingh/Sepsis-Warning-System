@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 class Config:
     # Paths
     
-    DATA_DIR: Path = BASE_DIR / "data" / "raw"
+    DATA_DIR: Path = BASE_DIR / "data" / "physionet"
     MODEL_DIR: Path = BASE_DIR / "backend" / "models"
     MODEL_PATH: Path = MODEL_DIR / "sepsis_model.joblib"
 
