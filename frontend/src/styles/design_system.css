@@ -6,19 +6,26 @@
 :root {
   /* --- Color Palette --- */
   /* Backgrounds */
-  --bg-deep: #0a0e17;
-  --bg-surface: #111827;
-  --bg-glass: rgba(17, 24, 39, 0.7);
-  --bg-glass-strong: rgba(17, 24, 39, 0.95);
+  --bg-deep: #020617;
+  /* Midnight Slate */
+  --bg-surface: #0f172a;
+  /* Deep Navy */
+  --bg-glass: rgba(15, 23, 42, 0.7);
+  --bg-glass-strong: rgba(15, 23, 42, 0.95);
 
   /* Accents */
-  --accent-cyan: #06b6d4;      /* Primary: Tech/Neutral */
-  --accent-cyan-glow: rgba(6, 182, 212, 0.4);
-  --accent-purple: #8b5cf6;    /* Secondary: AI/Model */
-  --accent-purple-glow: rgba(139, 92, 246, 0.4);
-  --accent-amber: #f59e0b;     /* Warning */
-  --accent-rose: #f43f5e;      /* Danger/High Risk */
-  --accent-emerald: #10b981;   /* Safe/Low Risk */
+  --accent-cyan: #06b6d4;
+  /* Primary: Tech/Neutral */
+  --accent-cyan-glow: rgba(6, 182, 212, 0.15);
+  --accent-purple: #8b5cf6;
+  /* Secondary: AI/Model */
+  --accent-purple-glow: rgba(139, 92, 246, 0.15);
+  --accent-amber: #f59e0b;
+  /* Warning */
+  --accent-rose: #f43f5e;
+  /* Danger/High Risk */
+  --accent-emerald: #10b981;
+  /* Safe/Low Risk */
 
   /* Text */
   --text-primary: #f3f4f6;
@@ -37,7 +44,7 @@
   --radius-lg: 16px;
   --radius-md: 12px;
   --radius-sm: 8px;
-  
+
   /* --- Transitions --- */
   --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -48,13 +55,33 @@
   width: 6px;
   height: 6px;
 }
+
 ::-webkit-scrollbar-track {
-  background: var(--bg-deep); 
+  background: var(--bg-deep);
 }
+
 ::-webkit-scrollbar-thumb {
-  background: #374151; 
+  background: #374151;
   border-radius: 3px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
-  background: #4b5563; 
+  background: #4b5563;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
 }
